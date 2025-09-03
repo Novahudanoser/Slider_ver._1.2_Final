@@ -1,0 +1,271 @@
+/* Обнуление */
+*,
+*::before,
+*::after {
+  padding:0;
+  margin: 0;
+  border: 0;
+  box-sizing: border-box;
+}
+a {
+  text-decoration: none;
+}
+ul,
+ol,
+li {
+  list-style: none;
+}
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+  font-weight: inherit;
+  font-size: inherit;
+}
+/*--------------------body--------------------*/
+body {
+  margin: 0 auto;
+  font-family: "Nunito Sans", Helvetica, Arial, sans-serif;
+  font-style: normal;
+  font-weight: 400;
+  font-size: 11px;
+  line-height: 15px;
+  color: #FFFFFF;
+  max-width: 1440px;
+}
+
+.container__second {
+  max-width: 1171px;
+  margin: 0;
+}
+
+.yeseva {
+  font-family: "Yeseva One", Helvetica, Arial, sans-serif;
+  font-style: normal;
+  font-weight: 400;
+  text-transform: uppercase;
+  color: #FFFFFF;  
+}
+
+.box__two {
+  padding-right: 50px;
+}
+
+.box__two-case {
+  height: 75px;
+  width: 256px;
+  display: flex;
+  justify-content: space-between;
+  margin-top: 68px;
+}
+
+.box__three-line{
+  padding-top: 43px;
+}
+.box__three {
+  margin-left: 8px;
+}
+
+.slider__section {
+  margin: 0 auto;
+  height: 783px;
+  width: 1440px;
+  background-color: #131313;
+}
+
+.second {
+  display: flex;
+  padding-top: 107px;
+  margin: 0 auto;
+}
+
+.title__two {
+  font-size: 27px;
+  line-height: 37px;
+  letter-spacing: -0.07em;
+  color: #E3B873;
+}
+
+.text__two {
+  margin: 0 auto;
+  font-size: 14px;
+  line-height: 27px;
+  padding-top: 23px;
+  letter-spacing: -0.005em;
+}
+
+.subtitle__one {
+  margin: 0 auto;
+  font-size: 18px;
+  line-height: 25px;
+  color: #E3B873;
+}
+
+.repair {
+  padding-top: 32px;
+}
+
+.cost {
+  padding-top: 54px;
+}
+
+.case__one {
+  margin: 0;
+  padding-right: 65px;
+}
+
+.object__one {
+  padding-top: 47px;
+  display: flex;
+}
+
+.text__three {
+  display: flex;
+  flex-direction: column;
+  font-size: 13px;
+  line-height: 21px;
+  padding-top: 8px;
+  opacity: 1;
+  transition: opacity 0.5s ease, transform 0.5s ease;
+  transform: translateX(0);
+}
+
+.text__three.fade-out {
+  opacity: 0;
+  transform: translateX(-7px);
+}
+
+.text__three span {
+  display: block;
+}
+
+.main__navigation {
+  padding-left: 0;
+  list-style: none;
+  display: flex;
+  justify-content: space-between;
+  margin: 0 auto;
+}
+
+.main__navigation-link {
+  text-decoration: none;
+  color: rgba(255, 255, 255, 0.3);
+  font-size: 14px;
+  line-height: 19px;
+  padding-right: 56px;
+  text-underline-offset: 10px; 
+}
+
+.main__navigation-link:hover, .main__navigation-link.active{
+  color: rgba(227, 184, 115, 1);
+  text-decoration: underline
+}
+
+.slider {
+  display: flex;
+  position: relative;
+  margin: 20px 0;
+  justify-content: center;
+}
+
+.slider__images {
+  position: relative;
+  width: 679px;
+  height: 483px;
+  margin-top: 29px;
+}
+
+.slider__image-background {
+  bottom: 0;
+  position: absolute;
+  height: 30px;
+  width: 679px;
+  z-index: 1;
+  background: rgba(0, 0, 0, 0.5);
+}
+
+.slider__images__title {
+  font-size: 30px;
+  position: absolute;
+  left: 0;
+  bottom: 0;
+  width: 100%;
+  color:#E3B873;
+  text-align: center;
+  z-index: 1;
+  padding: 7px 0;
+  opacity: 1;
+  transition: opacity 0.5s ease, transform 0.5s ease;
+  transform: translateY(0);
+}
+
+.slider__images__title.fade-out {
+  opacity: 0;
+  transform: translateX(7px);
+}
+
+.slider__images .image {
+  background-size: cover;
+  background-position: center center;
+  width: 100%;
+  height: 100%;
+  position: absolute;
+  left: 0;
+  top: 0;
+  opacity: 0;
+  transition: opacity 800ms ease;
+}
+
+.slider__images .image.active {
+  opacity: 1;
+}
+
+.slider__arrows {
+  padding-top: 82px;
+  width: 205px;
+  display: flex;
+  color: #fff;
+  justify-content: space-between;
+}
+
+.slider__arrow {
+  font-size: 20px;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.slider__arrow:hover {
+  filter: invert(32%) sepia(0%) saturate(1451%) hue-rotate(190deg) brightness(92%) contrast(72%);
+}
+
+.slider__arrow:active {
+  transform: scale(1.20);
+}
+
+.slider__dots {
+  display: flex;
+  justify-content: center;
+  gap: 7px;
+}
+
+.slider__dots-item {
+  width: 10px;
+  height: 10px;
+  background: #5a5a5a;
+  border-radius: 50%;
+  margin: 0 5px;
+  cursor: pointer;
+  transition: background 0.4s ease;
+}
+
+.slider__dots-item:hover, .slider__dots-item.active {
+  background: white;
+}
+
+.slider__dots-item:active {
+  transform: scale(1.20);
+}
